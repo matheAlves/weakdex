@@ -6,5 +6,9 @@ module.exports = defineConfig([
   expoConfig,
   {
     ignores: ['dist/*'],
+    plugins: ['prettier'],
+    rules: {
+      'prettier/prettier': 'error',
+    },
   },
 ]);
